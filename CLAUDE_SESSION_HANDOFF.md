@@ -164,3 +164,8 @@
 - 저작권 영상(BBC 등)은 수집하지 않는다.
 - "현장 정확도"를 주장하지 않는다. 벤치마크(사진)와 현장 영상 결과는 구분해서 말한다.
 - 여러 변수를 한꺼번에 바꾸지 않는다. 결과가 나빠도 기록에서 빼지 않는다.
+
+## 12. 검증표 관리 / Workbook updates · 2026-12-16 KST
+
+- **[완료]** 저장소의 XLSX에서 #16의 테스트 분류를 확인했다. Claude Sheet의 이후 변경은 이 사본에 자동 반영되지 않는다. / The export lists #16 as test. Later sheet edits do not sync automatically.
+- **[제안]** 분할 전에 시트와 사본을 대조한다. 어느 쪽을 원본으로 삼을지는 미정이다. 시트를 원본으로 쓴다면 수정 후 사본을 다시 내려받는다. / Compare both versions before splitting. The primary copy is undecided. If the sheet is primary, refresh the export after edits.
