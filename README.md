@@ -10,6 +10,7 @@
 | [CHANGELOG.md](CHANGELOG.md) | 9월부터 세션별 변화 / Session history |
 | [EXPERIMENTS.md](EXPERIMENTS.md) | v1–v3 수치와 v4 이후 설계 / Benchmarks and limits |
 | [VIDEO_SEARCH.md](VIDEO_SEARCH.md) | 영상 후보 26개 / Unverified footage leads |
+| [CLAUDE_SESSION_HANDOFF.md](CLAUDE_SESSION_HANDOFF.md) | 12-12~16 영상 검증과 다음 라벨 / Footage review and next labels |
 | [TASKS.md](TASKS.md) | 등록 과제와 상태 / Tracker snapshot |
 | [SOURCES.md](SOURCES.md) | 과정 문서 위치와 근거 / Evidence guide |
 | [AGENTS.md](AGENTS.md) | 세션 기록과 커밋 규칙 / Maintenance |

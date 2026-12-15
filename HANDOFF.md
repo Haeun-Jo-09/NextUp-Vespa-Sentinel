@@ -31,6 +31,6 @@ The first proposed measure is time with at least one target visible divided by v
 
 - **완료** — 공개 이미지 탐지 실험과 자료 정리. [실험 수치](EXPERIMENTS.md)와 [영상 후보](VIDEO_SEARCH.md)를 구분한다.
 - **미확인** — v4 학습, 현장 방문 계수, 하드웨어 성능, 방제 효과, 손실 추정과 경보 전달. [16개 과제](TASKS.md)는 모두 미완료다.
-- **제안** — 권리 확인된 짧은 영상 하나에 사람이 출현 구간, 방문, 꿀벌 출입과 동시 수를 표시한다. 모델 결과와 같은 시간축에서 비교하고 양봉가에게 어느 통을 먼저 볼지 묻는다.
+- **제안** — 권리 확인된 짧은 영상 하나에 사람이 출현 구간, 방문, 꿀벌 출입과 동시 수를 표시한다. 모델 결과와 같은 시간축에서 비교하고 양봉가에게 어느 통을 먼저 볼지 묻는다. 12-16 Claude 세션은 후보 25개의 실존을 확인했고, v4 학습은 결선 이후로 미루고 #16 출현 라벨부터 하자고 제안했다. 확정 판단은 아니다. / See [Claude session handoff](CLAUDE_SESSION_HANDOFF.md).
 
 **Pitch** — We trained a detector on still images. The next test is whether it can measure how long hornets are present at real hive entrances and help beekeepers decide where to spend their time. The proposed 2027 pilot targets 20 prototype cameras in spring and 100 monitored hives by year-end, subject to funding and field validation.
