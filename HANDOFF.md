@@ -37,6 +37,12 @@ The first proposed measure is time with at least one target visible divided by v
 
 누락 80행의 원본 파일을 확인했다. 게시 URL과 v3 학습 자료의 중복은 미확인이다. #16은 이용 범위 확인 후 한 장면의 예비 평가로 다루고, 다른 양봉장의 영상과 꿀벌만 보이는 구간을 추가하자는 제안이다. / The four source files are accounted for. Check reuse rights and v3 overlap separately. Treat #16 as a pilot. See [evaluation limits](EXPERIMENTS.md).
 
+## 12-16 · 국내 영상 사용 허락 / Korean footage
+
+사용자가 국내 연구자 본인 영상에 대한 포괄적 허락을 확인했다. 학습·내부 평가·결선 발표에 활용할 후보로 검토한다. #18·#5·#16의 권한은 별개다. / The user reported broad permission for the researcher's own material. This does not cover the other three sources.
+
+**제안 / Proposal.** [국내 비교 영상](EXPERIMENTS.md)의 28초 이상 36초 미만 구간을 초당 한 장으로 다시 뽑아 판독한다. 평가용으로 정하면 같은 출처의 파생본까지 학습에서 분리한다. / Review eight scheduled samples and keep this source group together. Check v3 overlap before claiming independence.
+
 ## 다음 검증 / Next review
 
 - **완료** — 공개 이미지 탐지 실험과 자료 정리. [실험 수치](EXPERIMENTS.md)와 [영상 후보](VIDEO_SEARCH.md)를 구분한다.

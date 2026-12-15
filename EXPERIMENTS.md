@@ -48,3 +48,9 @@ These figures come from session reports. ZIP contents were not independently aud
 **미확인 / Open.** 연결된 도구에서 기존 Roboflow v3 버전을 조회할 수 없어 학습·검증 분할과의 독립성은 확인하지 못했다. / Compare #16 against the actual v3 training and validation sources. Check reused scenes visually when identifiers differ. Keep unresolved groups out of proposed v4 training until reviewed.
 
 **제안 / Proposal.** #16 한 편은 한 카메라 장면의 예비 평가다. 41개 시점은 독립적인 현장 41곳을 대표하지 않는다. 유효한 N이 없으면 오탐률을 평가할 수 없다. / Report results per clip. Seek footage from another apiary and a bee-only interval. Report deliberately selected negative controls separately from natural presence estimates. A missing license field does not establish permission. Check extraction, local inference and presentation rights separately.
+
+## 2026-12-16 · 국내 비교 영상 / Korean comparison clip
+
+사용자 확인과 병합본 frames.csv·manifest.csv 기준이다. 원본 프레임 18장 중 장수말벌 후보 12장, 등검은말벌 후보 6장이다. 증강본 4장은 별도다. 후보 종명은 사람의 정답 판독을 거치기 전이다. / The source group contains 18 original frames and four derivatives. Candidate labels are unverified.
+
+기존 등검은말벌 후보 6장의 시각은 28, 29.5, 31.5, 33, 34, 34.5초다. 비교용으로 28~35초의 정수 시점 8장을 새로 표본화하자. / Proposed sampling uses one frame per second in [28, 36). Report this selected scene separately. It can test detections in context but cannot establish natural prevalence. No v3 result yet.
