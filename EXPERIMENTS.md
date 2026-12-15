@@ -54,3 +54,19 @@ These figures come from session reports. ZIP contents were not independently aud
 사용자 확인과 병합본 frames.csv·manifest.csv 기준이다. 원본 프레임 18장 중 장수말벌 후보 12장, 등검은말벌 후보 6장이다. 증강본 4장은 별도다. 후보 종명은 사람의 정답 판독을 거치기 전이다. / The source group contains 18 original frames and four derivatives. Candidate labels are unverified.
 
 기존 등검은말벌 후보 6장의 시각은 28, 29.5, 31.5, 33, 34, 34.5초다. 비교용으로 28~35초의 정수 시점 8장을 새로 표본화하자. / Proposed sampling uses one frame per second in [28, 36). Report this selected scene separately. It can test detections in context but cannot establish natural prevalence. No v3 result yet.
+
+## 2026-12-16 · 예측 전 평가 규약 / Pre-inference scoring protocol
+
+근거: 사용자 전달 CSV 점검 보고. 원본 CSV는 이 세션에서 직접 열지 못했다. 49장 판독 완료, U 0장으로 보고되었으며 #16의 s040은 엔딩 크레딧 페이드로 사전 제외한다. 원본 라벨은 보존한다. / Reported human review of all 49 samples; one pre-inference exclusion leaves 48. No predictions were inspected in this session.
+
+| Clip | Reviewed | Excluded | Valid | Y | N | U |
+|---|---:|---:|---:|---:|---:|---:|
+| #16 (KzgL_Jcn5kc) | 41 | 1 | 40 | 34 | 6 | 0 |
+| KR01 | 8 | 0 | 8 | 6 | 2 | 0 |
+| Total | 49 | 1 | 48 | 40 | 8 | 0 |
+
+**Fixed prediction rule / 예측 규칙:** v3, any Asian Hornet OR Hornet detection with confidence >= 0.55 gives Y; otherwise N for a successfully processed frame. Missing/error predictions are not N. This is broad hornet presence, not species-specific accuracy. Confirm human target definition matches this union and confirm identical human/model field of view (especially KR01 crop vs full frame) before scoring. If incompatible, resolve and record the protocol before viewing predictions. Record inference version and all relevant preprocessing/postprocessing settings. 0.55 is a historical operating point chosen on the earlier image test, not a newly validation-selected optimum. Do not tune on these clips.
+
+**Baseline / 기준선:** always predict Y. #16 P=85%, R=100%, F1=91.89%, specificity=0%; KR01 P=75%, R=100%, F1=85.71%, specificity=0%; pooled P=83.33%, R=100%, F1=90.91%, specificity=0%. Report per-clip TP/FP/TN/FN, precision, recall, F1, specificity, observed/predicted presence proportions and absolute percentage-point difference; pooled results are supplementary. Counts are temporally correlated, only eight valid negatives in total. Do not equate sampled presence with continuous duration, unique visits, species accuracy or field generalization. Count error is supplementary only if count labels and prediction rules are aligned.
+
+**Local preflight / 로컬 점검:** fill labeler field locally, distinguish completed GT from blank template, preserve original CSV; reported KR01 evaluation copy renames columns for presence_eval.py without changing labels. Check row IDs, timestamps, valid Y/N counts, exclusion, duplicate keys, missing predictions, ROI and reuse rights. v3 training/validation source overlap remains unresolved. No inference or score has been run here; no raw assets or personal labeler identity published.
