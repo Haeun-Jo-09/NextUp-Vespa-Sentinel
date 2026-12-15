@@ -33,6 +33,10 @@ The first proposed measure is time with at least one target visible divided by v
 - **대기** — #18·#5는 메타데이터만 확인했다. 다운로드 권한이 확인될 때까지 추출을 보류한다. 병합본은 [원본 4편의 출처 확인](EXPERIMENTS.md)이 남았다. / Both Korean clips await permission. Overlap checks remain incomplete.
 - **다음 제안** — #16의 대상 종을 먼저 정의하고 예측을 보기 전에 Y·N·U로 판독한다. 검증 세트로 임계값을 고정한 뒤 같은 41장을 로컬에서 추론한다. / Define the target, label independently, lock the threshold on validation data and compare the same samples. Report valid and excluded counts.
 
+## 12-16 · 출처 대조 후속 / Source review
+
+누락 80행의 원본 파일을 확인했다. 게시 URL과 v3 학습 자료의 중복은 미확인이다. #16은 이용 범위 확인 후 한 장면의 예비 평가로 다루고, 다른 양봉장의 영상과 꿀벌만 보이는 구간을 추가하자는 제안이다. / The four source files are accounted for. Check reuse rights and v3 overlap separately. Treat #16 as a pilot. See [evaluation limits](EXPERIMENTS.md).
+
 ## 다음 검증 / Next review
 
 - **완료** — 공개 이미지 탐지 실험과 자료 정리. [실험 수치](EXPERIMENTS.md)와 [영상 후보](VIDEO_SEARCH.md)를 구분한다.
