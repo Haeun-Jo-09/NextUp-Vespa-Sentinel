@@ -43,6 +43,12 @@ The first proposed measure is time with at least one target visible divided by v
 
 **제안 / Proposal.** [국내 비교 영상](EXPERIMENTS.md)의 28초 이상 36초 미만 구간을 초당 한 장으로 다시 뽑아 판독한다. 평가용으로 정하면 같은 출처의 파생본까지 학습에서 분리한다. / Review eight scheduled samples and keep this source group together. Check v3 overlap before claiming independence.
 
+## 12-16 · Ground Truth 판독 완료 보고 / Human labels reported complete
+
+사용자 전달 CSV 점검 보고에 따르면 #16 41장, KR01 8장 판독 완료(U=0). 엔딩 크레딧 s040은 예측 전 제외하여 유효 48장(#16 34Y/6N, KR01 6Y/2N). KR01 평가용 CSV 열 이름 정규화도 보고되었다. 원본 CSV는 이 세션에서 확인하지 못했다. / Reported complete human review; the latest counts supersede the earlier 0/41 status.
+
+**다음 / Next:** [예측 전 평가 규약](EXPERIMENTS.md#2026-12-16--예측-전-평가-규약--pre-inference-scoring-protocol)에 따라 v3 Asian Hornet OR Hornet confidence >= 0.55와 Always Y 기준선을 사용한다. 추론 전 사람 라벨 대상 일치, KR01 crop/full frame, GT 파일 선택, 판독자 표기, 출처 권리 및 v3 학습 중복을 확인한다. / Verify local CSVs, target scope, ROI, rights and model access; then infer the 48 valid samples and report per-clip scores. This is a pilot, not species-specific or generalized field accuracy. No real predictions yet.
+
 ## 다음 검증 / Next review
 
 - **완료** — 공개 이미지 탐지 실험과 자료 정리. [실험 수치](EXPERIMENTS.md)와 [영상 후보](VIDEO_SEARCH.md)를 구분한다.
