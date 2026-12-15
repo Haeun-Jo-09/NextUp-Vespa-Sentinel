@@ -1,0 +1,36 @@
+# Vespa Sentinel · 2026-12-16 KST
+
+12월 15일 제품 인수인계와 16일 영상 탐색 기록을 합친 공개용 요약이다. / This handoff combines the product review and the latest footage search.
+
+## 먼저 볼 벌통 / Which hive first?
+
+초기에는 말벌을 볼 때마다 알리려 했다. 전문가 인터뷰에서 등검은말벌이 하루 종일 반복해서 나타난다는 점을 듣고, 출품 당시에는 방문 계수·일일 압력 점수(HPS)·꿀벌 손실 추정을 제시했다. 지금 가장 먼저 검증할 질문은 **관측 기록이 양봉가의 점검 순서를 바꾸는가**이다.
+
+예를 들어 최근 10분을 두 카메라가 모두 정상 촬영했고 3번 벌통에서는 7분, 5번에서는 1분 동안 말벌이 보였다면 3번을 먼저 볼 근거가 된다. 5번 카메라가 9분간 꺼져 있었다면 이 비교를 보류한다. 이 숫자는 설명용이다.
+
+The first proposed measure is time with at least one target visible divided by valid observation time. Merge overlapping intervals. Exclude outages and report missing coverage. Compare hives only under comparable views and observation windows.
+
+## 작동 설계 / Proposed workflow
+
+1. 벌통보다 높은 지지대에서 하단 출입구를 촬영한다. 원안처럼 지붕까지 담을 때 작은 곤충의 픽셀 크기, 역광, 가림과 비를 점검한다. / Validate framing and visibility.
+2. RF-DETR이 프레임별 종류와 박스를 예측한다. 5초간 초당 10개 프레임에서 보인 한 마리는 박스 50개를 남길 수 있다. / Link detections across frames. ByteTrack is a candidate.
+3. 추적 ID와 방문 이벤트를 구분한다. 화면 이탈 후 재등장 기준은 미정이다. / Test crossings, occlusions and returns against human labels. Visits cannot identify unique insects across a day.
+4. 벌통·카메라·모델 버전, 시간 구간, 종, 신뢰도, 동시 수, 유효 관찰 시간과 수신 상태를 기록한다. / Buffer locally and reconcile events after outages.
+5. 등검은말벌은 시간대별 관측과 반복 구간을 요약한다. 장수말벌 2~3마리 동시 출현은 출품 당시의 경보 가설이다. / Validate a dedicated class, missed events, duplicates, false alarms and end-to-end delivery delay. A simultaneous sighting alone cannot establish a raid.
+6. 저녁에는 전날 같은 시간과 비교하고 주간에는 반복 구간을 보여준다. / Compute counts in software. Korean summaries should verbalize verified numbers only.
+
+## 현장 운영 / Deployment and interpretation
+
+- **작업 일지** — 아침 계획, 실제 작업 시각·대상·방법, 취소·미기록을 구별한다. 관측 구간을 이어 보여준다. 방제 후 감소에는 시간대, 날씨, 계절, 봉군 상태가 섞인다. VS-020에서 방법별 효과 시점과 관찰 기간을 자문할 예정이다.
+- **Control studies** — Define the outcome first. Compare matched hives and repeated windows. Keep counts, bee traffic, labor and predation separate. HPS weights and loss calibration remain open.
+- **지도** — 동의한 자료만 지역 단위로 집계한다. 관측 지점 수, 유효 시간, 갱신 시점과 빈 지역을 표시한다. 농가에는 자기 벌통 비교, 연구자와 기관에는 장기 패턴 및 조사 우선순위가 목적이다.
+- **Deployment** — A cloud stream is a demo option. Rural operation needs measured throughput, power, weather resistance and offline recovery. On-device inference does not guarantee remote delivery. Compare analysis rates on identical clips to quantify missed short events.
+- **비용과 사업** — 출품 목표는 부품비 대당 100달러 미만이다. 당시 검토한 249달러 연산 키트 하나를 4통이 공유하면 통당 연산비만 62.25달러다. 20통에 5키트면 1,245달러다. 다중 영상 처리, 카메라, 전원, 설치, 통신 비용은 별도 검증이 필요하다. 소규모 농가의 사용 가치와 기관 구매·보조 가능성을 각각 확인한다.
+
+## 다음 검증 / Next review
+
+- **완료** — 공개 이미지 탐지 실험과 자료 정리. [실험 수치](EXPERIMENTS.md)와 [영상 후보](VIDEO_SEARCH.md)를 구분한다.
+- **미확인** — v4 학습, 현장 방문 계수, 하드웨어 성능, 방제 효과, 손실 추정과 경보 전달. [16개 과제](TASKS.md)는 모두 미완료다.
+- **제안** — 권리 확인된 짧은 영상 하나에 사람이 출현 구간, 방문, 꿀벌 출입과 동시 수를 표시한다. 모델 결과와 같은 시간축에서 비교하고 양봉가에게 어느 통을 먼저 볼지 묻는다.
+
+**Pitch** — We trained a detector on still images. The next test is whether it can measure how long hornets are present at real hive entrances and help beekeepers decide where to spend their time. The proposed 2027 pilot targets 20 prototype cameras in spring and 100 monitored hives by year-end, subject to funding and field validation.

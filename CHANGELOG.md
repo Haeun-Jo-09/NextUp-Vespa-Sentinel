@@ -1,0 +1,46 @@
+# Vespa Sentinel · 변경 기록 / Change log
+
+사건일 기준, 한국 시간. 2026-12-16에 과거 자료를 소급 정리했다. Git 커밋 시각은 실제 기록 시각이다. S 번호는 이 문서의 대화 색인이며 한 행에 여러 대화의 공통 결론을 묶을 수 있다.
+
+Dates refer to events in Korea. The initial backfill covers 25 visible project threads including the archive setup. Summaries reflect available messages and documents. Some long threads loaded partially. Dates without direct evidence are grouped by phase.
+
+## 2026-09 · 지원 준비 / Application
+
+| 시점 | 세션 또는 근거 | 변경과 이유 / Outcome |
+|---|---|---|
+| 초기 | S01 아이디어 비교 | 시각장애인의 스마트폰 음성 조작을 돕는 에이전트와 기존 접근성 서비스 비교. 별도 아이디어로 보존. / Accessibility research preceded the hornet project. |
+| 09-16 | S02 지원 요약 | 공모 요강과 초기 아이디어 메모 대조. / Reviewed eligibility and the founder application. |
+| 지원 단계 | S03 동의서 | 참가 조건과 온라인 발표, 여행 비용 질문 분리. / Reviewed consent and remote participation. |
+| 출품 준비, 전환일 미상 | 출품 패키지 → 영문 답변·영상 | 양봉장으로 주제 전환. 전문가 의견을 반영해 반복 출현은 계수하고 장수말벌 동시 출현은 긴급 알림 후보로 분리. / Frequent sightings made per-sighting alerts impractical. |
+| 09-30 기준 | 11-18 실험 인계서 | 584장으로 RF-DETR 후보 80개 비교. v3를 출품 근거로 사용. / Historical baseline documented in [experiments](EXPERIMENTS.md). |
+
+10월의 독립 세션 날짜와 정확한 제출 시각은 확인되지 않았다. / October activity is not independently dated here.
+
+## 2026-11 · 결선과 검증 설계 / Finalist preparation
+
+| 시점 | 세션 또는 근거 | 변경과 이유 / Outcome |
+|---|---|---|
+| 11-15 | S04 결선 회신 | 결선 선정 안내를 확인하고 참여 회신 문안 검토. / Reviewed finalist confirmation. |
+| 결선 준비 | S05 Precision·Recall | 오탐과 누락의 비용 및 F1 해석 학습. / Separated false alarms from missed detections. |
+| 11-16 | S06 발표 구성 · S07 학습 방식 | 한국어로 문제와 실험 근거를 이해한 뒤 영어로 연습. / Separate demonstrated results from plans in the pitch. |
+| 11-17 | S08 비교 분석 | 국내 AI 방제, VespAI, 기존 방제법 비교. 농가가 기록을 어떻게 쓸지가 사업 가설. / Explored buyers and the value of longitudinal monitoring. |
+| 11-17 | S09 신고 통계 | 신고·신빙성 판단·확정 사례의 분모 확인 필요. / Do not derive classifier accuracy from public reports. |
+| 11-17 | S10 봉군 규모 | 개별 꿀벌 손실 추정과 봉군 소실 구분. / Individual losses and colony loss require different evidence. |
+| 11-17~18 | S11 RF-DETR 설명 · S12 예상 질문 | 탐지기, 저녁 요약, 지도, 2027 목표를 영한으로 연습. / Rehearsed the pilot and field-report goals. |
+| 11-18 | S13 발표 일정 | 발표 방식과 세부 일정 확인 필요성을 기록. / Timing was still pending at this stage. |
+| 11-18~19 논의 | S14 데이터셋 점검 · S15 실험 재설계 | v4 통제 실험에서 실제 벌통 방문 평가까지 범위 확장. 박스 기준선 우선, 분할은 비교 후보. / Prepared samples. No v4 training confirmed. |
+| 11-27~28 | S16 외부 출처 · 혼동종 인계서 | 출처별 영향과 불확실성을 영한으로 정리. 유사 곤충은 미동정 후보로 유지. / Recorded evidence provenance and potential hard negatives. |
+
+## 2026-12 · 현장 자료와 제품 결정 / Field evidence and product decisions
+
+| 시점 | 세션 또는 근거 | 변경과 이유 / Outcome |
+|---|---|---|
+| 12-03 | S17 연구자 문의 | 영상 이용 허락과 근접 자료 요청 문안 검토. / A request draft does not establish permission. |
+| 12-07 | S18 영문 회신 | 결선 일정 응답 문안 검토. / Reviewed professional correspondence and reminder boundaries. |
+| 12-10 전후 | S19 결선 안내 | 온라인 발표와 질의응답 각 5분 기준으로 준비. / Planned for a five-minute pitch and five-minute Q&A. |
+| 12-12 | S20 영상 데이터셋 | 기존 Starter와 영상 자료 병합. 세션 보고 기준 이미지 125장, 클립 18개. / Merged assets still require label review. |
+| 12-12 | S21 혼동종 | 등검은말벌과 장수말벌 각각에 대해 유사종 검토. / Separate species identification from harm assessment. |
+| 12-12~16 | S22 벌통 영상 탐색 | 대상 종을 확대해 후보 26개 정리. / Source discovery only. See [video handoff](VIDEO_SEARCH.md). |
+| 12-15 | S23 할 일 관리 | VS-005~020 등록. / Established a shared task tracker with 16 open items. |
+| 12-15 | S24 제품 작동 흐름 | 우선 확인할 벌통·시간대 판단에 집중. 방제 효과 판정은 보류. / Prioritize observed presence and link work logs to observations. |
+| 12-16 | S25 기록 관리 | 기존 README에서 시작해 문서와 대화 색인을 Git으로 관리. / Established the public archive and session instructions. |
