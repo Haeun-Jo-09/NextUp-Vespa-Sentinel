@@ -15,7 +15,7 @@ Drive 폴더의 등록일과 실제 사건일을 구분한다. 공개 저장소�
 | 03_Research and References | Vespa_Sentinel_External_Sources_EN_KO.docx | 출처 추적 / Reference collection |
 | 03_Research and References | Vespa Sentinel External Sources 영한 보고서 | 출처 추적 / Reference collection |
 | 04_Datasets | Vespa_Sentinel_Video_Frames.zip | 자료 목록 확인 / Archive inventory only |
-| 04_Datasets | Vespa_Sentinel_Merged_Dataset.zip | 자료 목록 확인 / Archive inventory only |
+| 04_Datasets | Vespa_Sentinel_Merged_Dataset.zip | 12-16 두 CSV의 출처·누락 대조 / [Source index review](EXPERIMENTS.md) |
 | 저장 파일 | Vespa_Sentinel_Video_Search_Handoff.md | 12-16 영상 후보 / Video leads |
 | NE Next Up | 프로젝트 대화 25개 / 25 visible threads | [세션 색인](CHANGELOG.md) · 요약과 인수인계로 보완 / Partial threads supplemented by handoffs |
 

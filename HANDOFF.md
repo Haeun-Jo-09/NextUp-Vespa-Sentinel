@@ -27,6 +27,12 @@ The first proposed measure is time with at least one target visible divided by v
 - **Deployment** — A cloud stream is a demo option. Rural operation needs measured throughput, power, weather resistance and offline recovery. On-device inference does not guarantee remote delivery. Compare analysis rates on identical clips to quantify missed short events.
 - **비용과 사업** — 출품 목표는 부품비 대당 100달러 미만이다. 당시 검토한 249달러 연산 키트 하나를 4통이 공유하면 통당 연산비만 62.25달러다. 20통에 5키트면 1,245달러다. 다중 영상 처리, 카메라, 전원, 설치, 통신 비용은 별도 검증이 필요하다. 소규모 농가의 사용 가치와 기관 구매·보조 가능성을 각각 확인한다.
 
+## 12-16 02:46 KST · Cursor 진행 보고 / Evaluation status
+
+- **준비** — #16의 1초 간격 표본 41장과 라벨 양식이 준비됐다. 사람 라벨은 0/41이다. 평가 스크립트는 합성 입력으로만 시험했다. / Cursor reported a synthetic test pass. No v3 video results yet.
+- **대기** — #18·#5는 메타데이터만 확인했다. 다운로드 권한이 확인될 때까지 추출을 보류한다. 병합본은 [원본 4편의 출처 확인](EXPERIMENTS.md)이 남았다. / Both Korean clips await permission. Overlap checks remain incomplete.
+- **다음 제안** — #16의 대상 종을 먼저 정의하고 예측을 보기 전에 Y·N·U로 판독한다. 검증 세트로 임계값을 고정한 뒤 같은 41장을 로컬에서 추론한다. / Define the target, label independently, lock the threshold on validation data and compare the same samples. Report valid and excluded counts.
+
 ## 다음 검증 / Next review
 
 - **완료** — 공개 이미지 탐지 실험과 자료 정리. [실험 수치](EXPERIMENTS.md)와 [영상 후보](VIDEO_SEARCH.md)를 구분한다.

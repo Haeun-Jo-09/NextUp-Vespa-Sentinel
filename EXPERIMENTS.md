@@ -24,3 +24,19 @@ At 0.55 confidence, Asian Hornet precision was 27/29 on test and 53/57 on valida
 Starter에는 벌통 입구 20프레임과 국내 장수말벌 사진 4장 관련 준비 기록이 있다. 12월 추가 영상 3개에서 54프레임, 편집 클립 14개, 증강 4장이 보고됐다. 최종 병합본은 총 125장과 클립 18개로 보고됐다. 합계에 추가분을 다시 더하지 않는다.
 
 These figures come from session reports. ZIP contents were not independently audited during archival. Check master_index.csv, source rights, annotations and duplicates before training. A visually similar, unidentified insect remains a review candidate until its identity and model error are verified. No v4 result or field accuracy is established here.
+
+## 2026-12-16 · 벌통 영상 평가 준비 / Video evaluation readiness
+
+근거는 02:46 KST Cursor 브리핑과 12월 12일 병합본의 두 CSV다. / Sources are the Cursor status report and the merged archive indexes.
+
+| 영상 / Clip | 확인 범위 / Evidence | 상태 / Status |
+|---|---|---|
+| #16 | 45초, 1080p60, 0~40초에 초당 한 장 / 41 samples | 내부 평가용, 사람 라벨 0/41 / Human review pending |
+| #18 | 22분 50초, 1080p60 포맷 / Metadata only | 다운로드 보류 / Permission unconfirmed |
+| #5 | 2분 8초, 720p 포맷 / Metadata only | 다운로드 보류 / Permission unconfirmed |
+
+**출처 대조 / Overlap.** master_index.csv 125행과 manifest.csv 103행에서 세 영상 ID가 발견되지 않았다. 두 표에서 URL이 없는 80행은 동일한 파일 집합이다. 원본 해시 4개에 프레임 72장과 증강본 8장이 연결된다. Cursor는 채널 직접 일치와 #16 원본 해시 일치도 없다고 보고했다. / Resolve four source URLs and check for shared footage. The archive does not include the original v3 splits, so independence from training remains unverified.
+
+**평가 코드 / Scoring.** Cursor는 TP·FP·TN·FN, 정밀도·재현율·F1, 분당 오탐 표본 수, 사람과 모델의 출현 표본 비율 및 절대오차 계산을 구현하고 합성 테스트를 통과했다고 보고했다. / The local script and its test run were reported by Cursor. No real v3 predictions were available for comparison.
+
+**판독 제안 / Proposed protocol.** Y는 대상 확인, N은 대상 없음, U는 판독 불가다. 빈칸은 미작성으로 남긴다. 모델 결과가 빠진 표본은 다시 추론한다. 같은 유효 Y/N 표본에서 두 출현율을 비교하고 차이는 퍼센트포인트로 쓴다. / Count U and blanks separately. At one sample per second, short appearances can fall between samples. Report sampled presence for this clip. Continuous duration, visit counts and field accuracy remain unmeasured. The historical 0.55 threshold was selected on the image test set. Document a validation-based choice before scoring #16.
