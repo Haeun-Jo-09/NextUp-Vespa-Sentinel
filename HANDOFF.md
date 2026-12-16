@@ -56,3 +56,9 @@ The first proposed measure is time with at least one target visible divided by v
 - **제안** — 권리 확인된 짧은 영상 하나에 사람이 출현 구간, 방문, 꿀벌 출입과 동시 수를 표시한다. 모델 결과와 같은 시간축에서 비교하고 양봉가에게 어느 통을 먼저 볼지 묻는다. 12-16 Claude 세션은 후보 25개의 실존을 확인했고, v4 학습은 결선 이후로 미루고 #16 출현 라벨부터 하자고 제안했다. 확정 판단은 아니다. / See [Claude session handoff](CLAUDE_SESSION_HANDOFF.md).
 
 **Pitch** — We trained a detector on still images. The next test is whether it can measure how long hornets are present at real hive entrances and help beekeepers decide where to spend their time. The proposed 2027 pilot targets 20 prototype cameras in spring and 100 monitored hives by year-end, subject to funding and field validation.
+
+## 12-16 · 정답 파일 실물 점검 / Direct GT preflight
+
+- Drive의 #16 정답 시트에서 41개 고유 프레임과 0–40초 연속 시점을 확인했다. 사전 제외 s040을 빼면 34Y/6N, Y 중 가장자리·부분 가림 8개다. 판독자 열은 41개 모두 비어 있다. / Verified 40 valid samples and eight edge/partial positives; labeler remains blank.
+- KR01 보관 ZIP은 무결성 검사 통과, 28–35초 PNG 8장(360×640) 및 미작성 CSV 양식만 있다. 리뷰 화면은 중앙 확대가 기본이고 제목은 등검은말벌 출현 판독이다. 완료 CSV와 실제 사용 ROI, broad-hornet 대상 일치를 확인해야 한다. / The archived template is not completed GT. Confirm target definition and human/model ROI before predictions.
+- v3 연결 도구는 권한 오류, 웹은 로그인이 필요하다. 실제 추론과 학습 중복 확인은 여전히 미완료다. / Model access remains blocked; no predictions or scores. Obtain the completed KR01 CSV and approved model access (or local predictions after preflight). Do not change the tracker without a specific request.
