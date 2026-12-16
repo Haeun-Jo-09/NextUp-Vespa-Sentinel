@@ -1,6 +1,6 @@
 # 과제 현황 / Task snapshot
 
-2026-12-15 KST · NE_Next_Up_Task_Tracker.md 기준. 미완료 16건, 모두 할 일. 진행 중·대기·완료 각 0건. 우선순위와 마감일 미정. 번호는 우선순위가 아니다.
+2026-12-16 KST · NE_Next_Up_Task_Tracker.md 기준. 미완료 20건, 모두 할 일. 진행 중·대기·완료 각 0건. 우선순위와 마감일 미정. 번호는 우선순위가 아니다.
 
 The saved tracker is authoritative. This is a public snapshot. Sample collection alone does not close a validation task.
 
@@ -20,3 +20,8 @@ The saved tracker is authoritative. This is a public snapshot. Sample collection
 - [ ] VS-018 지역 Hotspot Map / Regional map
 - [ ] VS-019 장기적인 비전 정리 (발표용) / Long-term pitch vision
 - [ ] VS-020 교수님께 방제법별 예상 효력 발생 시점·관찰 기간·해석 기준 자문 요청 / Expert review of timing and interpretation
+
+- [ ] VS-021 Ground Truth CSV 정리 / Labeler and GT filenames
+- [ ] VS-022 판독 영역·대상 일치 확인 / Match ROI and target scope
+- [ ] VS-023 v3 접근·영상 권리·학습 중복 확인 / Access, rights and overlap
+- [ ] VS-024 유효 48장 추론·영상별 채점·Always Y 비교 / Pilot inference and baseline comparison
