@@ -96,3 +96,38 @@ These figures come from session reports. ZIP contents were not independently aud
 | 재현율 0의 해석 | NEG64에서 오탐이 0건이어도 낮은 민감도 때문일 수 있으므로 #16 결과와 함께 보고한다 |
 - NEG64 review CSV SHA-256: 48b78d8dbca4323462fc71cfa0ea658089f15c6774cac03deefa73c3f04d0cbf · 검수 Y 0장 / N 64장 · 2026-12-17 06:27:20 KST
 - KR01 판독 범위 확인(예측 전): 쇼츠 상하 여백만 제거한 화면으로 판독해 벌통 장면은 전체 프레임과 동일. 대상은 등검은말벌이며 장면에 장수말벌 없음 → Asian Hornet OR Hornet 규칙과 일치. 라벨 변경 없음.
+
+## 2026-12-17 · 사전등록 평가 결과 전체 / Preregistered results, all three sets
+
+기준: 사전등록 기록 커밋 700ccb8(06:30 KST) 이후 실행. v3 `…--247b42`, Asian Hornet OR Hornet confidence >= 0.55. 임계값·모델·규칙 변경 없음. 처리 실패 0장.
+
+| 평가 / Set | 표본 | TP | FP | TN | FN | 재현율 | 비고 |
+|---|---|---:|---:|---:|---:|---:|---|
+| #16 영상 (KzgL_Jcn5kc) | 40 (34Y/6N) | 0 | 0 | 6 | 34 | 0% | 대상 클래스 최고 신뢰도 0.34 |
+| KR01 영상 | 8 (6Y/2N) | 0 | 0 | 2 | 6 | 0% | 최고 0.30. 판독 화면은 상하 여백만 제거, 대상은 등검은말벌 |
+| NEG64 벌 전용 이미지 (음성 대조군, 별도 보고) | 64 (전부 N) | — | 3 | 61 | — | — | 출처 A 40장 중 3건(neg_006 0.70, neg_023 0.61, neg_025 0.60). B·C는 0건 |
+
+NEG64의 FP 중 neg_006·neg_023은 원본을 열어 꿀벌임을 확인했다. neg_025는 사람 재확인 대기. 검수에서 Y(말벌 보임)로 표시된 프레임은 0장이었다. / Two of the three false alarms were inspected and show honeybees.
+
+### 측정 도구 점검 (양성 대조군, 평가 수치 아님) / Pipeline check
+
+v3 테스트 분할의 근접 사진 Asian Hornet 10장을 같은 `predict_v3.py`로 돌렸다. 0.55 이상 9/10(0.66–0.86, 1장 0.21). 같은 분할의 Bees 5장은 최고 0.32. 이미지 해상도는 약 170–350px이고 스크립트는 리사이즈·크롭을 하지 않는다. 결론: 예측 경로는 정상이며 영상 장면에서의 낮은 신뢰도는 모델의 영상 일반화 한계와 일치한다. 이 15장은 v3 임계값 선택에 쓰인 테스트 자료라 성능 근거로 쓰지 않는다. / Pipeline is sound; the video gap is not a tooling bug. Cause (object size vs blur vs background vs angle) is unverified.
+
+### 사후 탐색 분석 (사전등록 아님) / Post hoc, exploratory
+
+저장된 신뢰도로 계산. 말벌 프레임 40장(#16 Y 34 + KR01 Y 6)과 음성 72장(영상 N 8 + NEG64 64).
+
+| 임계값 | 말벌 프레임 감지 | 음성 오탐 |
+|---|---:|---:|
+| 0.55 | 0/40 | 3/72 |
+| 0.30 | 2/40 | 19/72 |
+| 0.20 | 11/40 | 23/72 |
+| 0.15 | 18/40 | 26/72 |
+
+말벌 프레임 신뢰도 최대 0.34, 음성 최대 0.70. 두 분포 구분 지표(AUC)는 0.545. 임계값 조정만으로는 이 영상 조건을 구제할 수 없다. 한계: 말벌 프레임은 영상 2편 40장뿐이고 음성은 출처·화질이 이질적이다. 방향 탐색이며 성능 수치로 발표하지 않는다. / Lowering the threshold trades missed hornets for false alarms at a worse rate; exploratory only.
+
+### 해석과 금지 / Interpretation and limits
+
+- 말할 수 있는 것: "사전등록한 규칙으로 영상 2편의 말벌 프레임 40장 중 0장을 감지했고, 벌만 있는 공개 이미지 64장 중 3장에서 오경보가 났다. 근접 사진 10장 중에서는 9장을 감지했다."
+- 말할 수 없는 것: "영상에서는 항상 실패한다"(영상 2편), "원인은 크기다"(미검증), 사후 분석 수치를 성능으로 제시, 결과를 본 뒤 임계값 변경.
+- #16·KR01로 재학습하지 않는다. 평가 자료가 사라진다.

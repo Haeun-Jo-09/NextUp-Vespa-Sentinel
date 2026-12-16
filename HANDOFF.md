@@ -72,3 +72,11 @@ The first proposed measure is time with at least one target visible divided by v
 - **다음 / Next** — ① NEG64 검수 → 해시 기록 → 추론, ② KR01 판독 화면 확인 후 같은 규칙으로 추론, ③ 결과 확정 후 발표 자료.
 
 **발표 방향 제안 (미확정) / Pitch proposal (undecided).** 기존 Pitch 문단의 "다음 시험"이 실행됐고 결과는 부정적이다. "검증된 탐지기"가 아니라 "실제 벌통 영상에서 사전등록한 시험으로 도메인 격차를 발견했고, 그래서 영상 기반 데이터로 다음 단계를 설계한다"는 구조를 제안한다. 수치는 클립별로만 말하고, 원인은 가설로 말한다. / Present the preregistered negative result honestly as the finding that shapes the next build step.
+
+## 2026-12-17 07:00 KST · 결과 확정과 다음 단계 / Results and next steps
+
+**결과 / Results.** #16 0/34, KR01 0/6, NEG64 오경보 3/64(꿀벌). 근접 사진 대조군 9/10. 예측 경로는 정상이고 영상 장면에서 모델이 말벌을 확신 있게 잡지 못한다. 임계값 조정으로는 구제되지 않는다(사후 탐색, 구분 지표 AUC 0.545). 원인은 가설 단계다. [상세](EXPERIMENTS.md#2026-12-17--사전등록-평가-결과-전체--preregistered-results-all-three-sets)
+
+**발표 방향 / Pitch direction (제안, 사용자 확정 대기).** "이미지에서 잘 되던 모델을 사전등록한 규칙으로 실제 벌통 영상에 시험했더니 말벌 프레임을 잡지 못했다. 같은 모델·코드가 근접 사진에서는 9/10이었다. 그래서 다음은 벌통 영상 데이터다." 수치는 영상 클립별로, 원인은 가설로 말한다. 영상 재학습으로 개선했다는 주장은 오늘 밤 근거가 없다. / Present the negative result as the finding that defines the next build.
+
+**남은 일 / Open.** ① neg_025 원본을 사람이 재확인. ② Q&A 방어 문서에서 "모델이 되나" 계열 답변 수정. ③ 5분 영어 슬라이드·대본·리허설. ④ 시연 방식 결정(파이프라인 타임라인 / KR01 박스 / 목업, 목업은 예시 표기). ⑤ MAFRA 통계 원문 대조. ⑥ 교수님 `kOefGxUcpe8` 비교와 연속 원본 요청은 결선 이후로 미뤄도 된다. ⑦ 선택: 말벌 주변 크롭 입력 실험(사후 탐색, 보조 자료로만).
