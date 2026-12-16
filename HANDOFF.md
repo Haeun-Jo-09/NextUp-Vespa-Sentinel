@@ -60,5 +60,6 @@ The first proposed measure is time with at least one target visible divided by v
 ## 12-16 · 정답 파일 실물 점검 / Direct GT preflight
 
 - Drive의 #16 정답 시트에서 41개 고유 프레임과 0–40초 연속 시점을 확인했다. 사전 제외 s040을 빼면 34Y/6N, Y 중 가장자리·부분 가림 8개다. 판독자 열은 41개 모두 비어 있다. / Verified 40 valid samples and eight edge/partial positives; labeler remains blank.
-- KR01 보관 ZIP은 무결성 검사 통과, 28–35초 PNG 8장(360×640) 및 미작성 CSV 양식만 있다. 리뷰 화면은 중앙 확대가 기본이고 제목은 등검은말벌 출현 판독이다. 완료 CSV와 실제 사용 ROI, broad-hornet 대상 일치를 확인해야 한다. / The archived template is not completed GT. Confirm target definition and human/model ROI before predictions.
-- v3 연결 도구는 권한 오류, 웹은 로그인이 필요하다. 실제 추론과 학습 중복 확인은 여전히 미완료다. / Model access remains blocked; no predictions or scores. Obtain the completed KR01 CSV and approved model access (or local predictions after preflight). Do not change the tracker without a specific request.
+- KR01 보관 ZIP은 무결성 검사를 통과했으며 PNG 8장(360×640)과 빈 양식을 담고 있다. 별도로 저장한 `KR01_presence_labels.csv`에서 28–35초의 판독값 8개(6Y/2N)를 확인했다. 각 행은 서로 다른 PNG 파일명과 일치하며 판독자 칸은 모두 비어 있다. / The standalone CSV contains eight labels matching eight frame filenames. The ZIP contains a blank template. All eight labeler fields are empty.
+- 다음 단계는 두 자료의 판독자 정보를 비공개로 보완하고, KR01의 실제 판독 영역과 대상 범위를 확인하는 것이다. 리뷰 화면은 중앙 확대가 기본이고 제목은 등검은말벌을 가리킨다. / Confirm whether reviewers used the crop or full frame and whether they included both target classes in the [scoring protocol](EXPERIMENTS.md). Record labelers privately.
+- v3 연결 도구는 권한 오류, 웹은 로그인 필요로 접근이 막혔다. 영상 이용 범위와 학습 자료 중복도 확인해야 한다. / Verify model access, reuse rights and training overlap before inference. No v3 video scores are available. Do not change the tracker without a specific request.
