@@ -30,3 +30,11 @@ Drive 폴더의 등록일과 실제 사건일을 구분한다. 공개 저장소�
 - [NVIDIA 장치 사양](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/)
 
 외부 자료는 기존 기록에서 옮겼으며 이번 정리에서 링크의 최신 상태는 재검증하지 않았다. / These links preserve provenance and have not been independently refreshed.
+
+## 음성 대조군 출처 / Negative-control sources (CC BY 4.0)
+
+원본 이미지는 공개 저장소에 올리지 않는다. 표기 문구는 [NEG64 부록](PREREGISTRATION_ADDENDUM_NEG64_2026-12-17.md) §6.
+
+- [Sledevič, Mendeley Data v6, doi:10.17632/8gb9r2yhfc.6](https://doi.org/10.17632/8gb9r2yhfc.6) — detection 폴더만 사용
+- [bee counting, Roboflow Universe](https://universe.roboflow.com/bees-tbdsg/bee-counting) — 내려받은 판은 v11
+- [bee_and_pollen_counting, Roboflow Universe](https://universe.roboflow.com/beeandpollencounting/bee_and_pollen_counting) — v4, 640×640 stretch·자동 대비 전처리 포함

@@ -63,3 +63,12 @@ The first proposed measure is time with at least one target visible divided by v
 - KR01 보관 ZIP은 무결성 검사를 통과했으며 PNG 8장(360×640)과 빈 양식을 담고 있다. 별도로 저장한 `KR01_presence_labels.csv`에서 28–35초의 판독값 8개(6Y/2N)를 확인했다. 각 행은 서로 다른 PNG 파일명과 일치하며 판독자 칸은 모두 비어 있다. / The standalone CSV contains eight labels matching eight frame filenames. The ZIP contains a blank template. All eight labeler fields are empty.
 - 다음 단계는 두 자료의 판독자 정보를 비공개로 보완하고, KR01의 실제 판독 영역과 대상 범위를 확인하는 것이다. 리뷰 화면은 중앙 확대가 기본이고 제목은 등검은말벌을 가리킨다. / Confirm whether reviewers used the crop or full frame and whether they included both target classes in the [scoring protocol](EXPERIMENTS.md). Record labelers privately.
 - v3 연결 도구는 권한 오류, 웹은 로그인 필요로 접근이 막혔다. 영상 이용 범위와 학습 자료 중복도 확인해야 한다. / Verify model access, reuse rights and training overlap before inference. No v3 video scores are available. Do not change the tracker without a specific request.
+
+## 2026-12-17 06:00 KST · 중간 점검 / Checkpoint
+
+- **완료 / Done** — 사전등록 본문·NEG64 부록 푸시(54c913c, 추론 전). #16 40장 v3 추론·채점. NEG64 64장 추출.
+- **결과 / Result** — #16에서 동결 규칙 재현율 0/34, 대상 신뢰도 최대 0.34. 이미지 테스트 성능이 이 영상 조건으로 옮겨지지 않았다. [상세](EXPERIMENTS.md)
+- **막힘 / Blocked** — KR01: 판독 화면 확인 필요. NEG64: 사람 검수 필요. 연구자 원본 영상: 다운로드·중복 비교 전.
+- **다음 / Next** — ① NEG64 검수 → 해시 기록 → 추론, ② KR01 판독 화면 확인 후 같은 규칙으로 추론, ③ 결과 확정 후 발표 자료.
+
+**발표 방향 제안 (미확정) / Pitch proposal (undecided).** 기존 Pitch 문단의 "다음 시험"이 실행됐고 결과는 부정적이다. "검증된 탐지기"가 아니라 "실제 벌통 영상에서 사전등록한 시험으로 도메인 격차를 발견했고, 그래서 영상 기반 데이터로 다음 단계를 설계한다"는 구조를 제안한다. 수치는 클립별로만 말하고, 원인은 가설로 말한다. / Present the preregistered negative result honestly as the finding that shapes the next build step.

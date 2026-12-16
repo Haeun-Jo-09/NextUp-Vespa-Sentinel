@@ -70,3 +70,27 @@ These figures come from session reports. ZIP contents were not independently aud
 **Baseline / 기준선:** always predict Y. #16 P=85%, R=100%, F1=91.89%, specificity=0%; KR01 P=75%, R=100%, F1=85.71%, specificity=0%; pooled P=83.33%, R=100%, F1=90.91%, specificity=0%. Report per-clip TP/FP/TN/FN, precision, recall, F1, specificity, observed/predicted presence proportions and absolute percentage-point difference; pooled results are supplementary. Counts are temporally correlated, only eight valid negatives in total. Do not equate sampled presence with continuous duration, unique visits, species accuracy or field generalization. Count error is supplementary only if count labels and prediction rules are aligned.
 
 **Local preflight / 로컬 점검:** fill labeler field locally, distinguish completed GT from blank template, preserve original CSV; reported KR01 evaluation copy renames columns for presence_eval.py without changing labels. Check row IDs, timestamps, valid Y/N counts, exclusion, duplicate keys, missing predictions, ROI and reuse rights. v3 training/validation source overlap remains unresolved. No inference or score has been run here; no raw assets or personal labeler identity published.
+
+## 2026-12-17 · #16 사전등록 결과 / Preregistered result on clip #16
+
+사전등록 커밋 54c913c 이후 실행. 모델 `…rfdetr-nas-t1--247b42`, Asian Hornet OR Hornet confidence >= 0.55 → Y. 서버리스 추론, 1초당 1장, s000–s039.
+
+| | TP | FP | TN | FN | Precision | Recall | F1 | Specificity | 모델/사람 출현율 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| v3 (frozen) | 0 | 0 | 6 | 34 | — | 0% | — | 100% (6/6) | 0% / 85% (차 85%p) |
+| Always Y | 34 | 6 | 0 | 0 | 85% | 100% | 91.89% | 0% | 100% / 85% |
+
+**관찰 / Observations.** 40장 모두 추론에 성공했고 박스가 반환됐다(Bees·Wasp·Hornet·Asian Hornet). 프레임별 대상 클래스 최고 신뢰도는 중앙값 0.12, 최댓값 0.34이며 0.30 이상은 2장이다. 집계 대상이 아닌 Wasp의 최댓값은 0.46이다. 모델은 무언가를 보고 있으나 대상 클래스 확신도가 임계값에 크게 못 미친다. / The pipeline worked; target-class confidence stayed far below the frozen threshold.
+
+**해석 범위 / Scope.** 한 카메라 장면 40개 시점의 예비 평가다. 이미지 테스트 성능(mAP50 91.4%)이 이 영상 조건으로 옮겨지지 않았다는 증거이지, 모든 영상에서 실패한다는 증거는 아니다. TN 6은 감지 자체가 없어서 생긴 값이라 오탐 성능의 근거가 아니다. 원인 후보(작은 개체 크기, 1080×1080 크롭과 해상도 축소, 근접 사진 위주 학습 자료, 동작 흐림)는 검증 전 가설이다. / Evidence of a domain gap on this clip only. Causes are unverified hypotheses.
+
+**금지 / Not allowed.** 이 결과를 본 뒤 임계값을 낮춰 헤드라인으로 쓰지 않는다. 저장된 박스로 임계값을 훑는 분석은 하더라도 "사후 탐색"으로 분리 표기한다. / Any threshold sweep is post hoc and exploratory.
+
+## 2026-12-17 · 평가 보강 진행 / Evaluation reinforcement status
+
+| 항목 | 상태 |
+|---|---|
+| KR01 8장 | 사람 판독 화면(중앙 확대 vs 전체 프레임) 확인 전이라 추론 보류 |
+| NEG64 음성 대조군 | 64장 추출·해시 기록 완료. 사람 검수 → 검수 파일 해시 기록 → 추론 순서. 영상 평가와 합산하지 않는다 |
+| 연구자 원본 영상 | 다운로드와 KR01 중복 비교 전. 연속 원본 요청은 미발송 |
+| 재현율 0의 해석 | NEG64에서 오탐이 0건이어도 낮은 민감도 때문일 수 있으므로 #16 결과와 함께 보고한다 |
