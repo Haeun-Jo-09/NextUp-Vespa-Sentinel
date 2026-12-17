@@ -52,7 +52,7 @@ The first proposed measure is time with at least one target visible divided by v
 ## 다음 검증 / Next review
 
 - **완료** — 공개 이미지 탐지 실험과 자료 정리. [실험 수치](EXPERIMENTS.md)와 [영상 후보](VIDEO_SEARCH.md)를 구분한다.
-- **미확인** — v4 학습, 현장 방문 계수, 하드웨어 성능, 방제 효과, 손실 추정과 경보 전달. [20개 과제](TASKS.md)는 모두 미완료다.
+- **미확인** — v4 학습, 현장 방문 계수, 하드웨어 성능, 방제 효과, 손실 추정과 경보 전달. [과제 현황](TASKS.md)은 저장된 과제 원본을 따른다.
 - **제안** — 권리 확인된 짧은 영상 하나에 사람이 출현 구간, 방문, 꿀벌 출입과 동시 수를 표시한다. 모델 결과와 같은 시간축에서 비교하고 양봉가에게 어느 통을 먼저 볼지 묻는다. 12-16 Claude 세션은 후보 25개의 실존을 확인했고, v4 학습은 결선 이후로 미루고 #16 출현 라벨부터 하자고 제안했다. 확정 판단은 아니다. / See [Claude session handoff](CLAUDE_SESSION_HANDOFF.md).
 
 **Pitch** — We trained a detector on still images. The next test is whether it can measure how long hornets are present at real hive entrances and help beekeepers decide where to spend their time. The proposed 2027 pilot targets 20 prototype cameras in spring and 100 monitored hives by year-end, subject to funding and field validation.
@@ -80,3 +80,7 @@ The first proposed measure is time with at least one target visible divided by v
 **발표 방향 / Pitch direction (제안, 사용자 확정 대기).** "이미지에서 잘 되던 모델을 사전등록한 규칙으로 실제 벌통 영상에 시험했더니 말벌 프레임을 잡지 못했다. 같은 모델·코드가 근접 사진에서는 9/10이었다. 그래서 다음은 벌통 영상 데이터다." 수치는 영상 클립별로, 원인은 가설로 말한다. 영상 재학습으로 개선했다는 주장은 오늘 밤 근거가 없다. / Present the negative result as the finding that defines the next build.
 
 **남은 일 / Open.** ① neg_025 원본을 사람이 재확인. ② Q&A 방어 문서에서 "모델이 되나" 계열 답변 수정. ③ 5분 영어 슬라이드·대본·리허설. ④ 시연 방식 결정(파이프라인 타임라인 / KR01 박스 / 목업, 목업은 예시 표기). ⑤ MAFRA 통계 원문 대조. ⑥ 교수님 `kOefGxUcpe8` 비교와 연속 원본 요청은 결선 이후로 미뤄도 된다. ⑦ 선택: 말벌 주변 크롭 입력 실험(사후 탐색, 보조 자료로만).
+
+## 2026-12-17 KST · 연락 및 행사 계획 / Outreach and event planning
+
+[과제 원본](TASKS.md)에 양봉 영상 제작자와 VespAI에 각각 연락하고 여름 컨퍼런스 초안을 구상하는 일이 추가됐다. 23건 모두 원본에서 ‘할 일’ 상태다. / The tracker lists two outreach tasks and a summer conference outline. All 23 tasks remain open, including VS-024, whose pilot results are documented in [EXPERIMENTS.md](EXPERIMENTS.md).

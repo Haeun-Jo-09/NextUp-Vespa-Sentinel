@@ -62,3 +62,4 @@ Dates refer to events in Korea. The initial backfill covers 25 visible project t
 | 12-17 06:27 | S40 NEG64 검수 · 기록 700ccb8 | 하은이 64장을 검수해 전부 N(Y 0). 검수 CSV 해시와 KR01 판독 범위를 추론 전에 기록해 푸시(첫 푸시 a2cee5b는 한글이 깨져 UTF-8 수정본 700ccb8로 정정). / Review hash recorded before inference. |
 | 12-17 06:33 | S41 NEG64·KR01 사전등록 결과 | KR01 TP0/FP0/TN2/FN6(재현율 0). NEG64 64장 중 FP 3(출처 A, 신뢰도 0.60–0.70, 꿀벌 확인). / Both evaluations match #16: no detection at the frozen threshold, plus three false alarms on bee-only images. See [results](EXPERIMENTS.md). |
 | 12-17 06:46 | S42 양성 대조군 · 사후 분석 | 근접 사진 10장 중 9장이 0.55 이상으로 예측 경로 정상 확인. 임계값을 훑어도 말벌 프레임(최고 0.34)이 음성(최고 0.70)과 구분되지 않아 AUC 0.545. 사후 탐색이며 성능 수치 아님. / Pipeline verified; threshold tuning would not rescue the video condition. |
+| 12-17 | NE_Next_Up_Task_Tracker.md | 연락 계획 2건과 여름 컨퍼런스 초안 구상(VS-025~027)을 등록해 미완료 과제가 23건으로 늘었다. / Added two outreach tasks and a summer conference outline, bringing the [open task count](TASKS.md) to 23. |

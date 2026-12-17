@@ -1,8 +1,8 @@
 # 과제 현황 / Task snapshot
 
-2026-12-16 KST · NE_Next_Up_Task_Tracker.md 기준. 미완료 20건, 모두 할 일. 진행 중·대기·완료 각 0건. 우선순위와 마감일 미정. 번호는 우선순위가 아니다.
+2026-12-17 KST · NE_Next_Up_Task_Tracker.md 기준. 미완료 23건, 모두 할 일. 진행 중·대기·완료 각 0건. 우선순위와 마감일 미정. 번호는 우선순위가 아니다.
 
-The saved tracker is authoritative. This is a public snapshot. Sample collection alone does not close a validation task.
+The saved tracker is authoritative. All 23 tasks remain listed as to do. Sample collection alone does not close a validation task.
 
 - [ ] VS-005 실제 벌통 영상 데이터 확보 / Hive footage
 - [ ] VS-006 혼동종 및 Hard Negative 데이터 확장 / Hard negatives
@@ -25,3 +25,7 @@ The saved tracker is authoritative. This is a public snapshot. Sample collection
 - [ ] VS-022 판독 영역·대상 일치 확인 / Match ROI and target scope
 - [ ] VS-023 v3 접근·영상 권리·학습 중복 확인 / Access, rights and overlap
 - [ ] VS-024 유효 48장 추론·영상별 채점·Always Y 비교 / Pilot inference and baseline comparison
+
+- [ ] VS-025 양봉 영상 제작자에게 연락하기 / Contact a beekeeping video creator
+- [ ] VS-026 VespAI에 연락하기 / Contact VespAI
+- [ ] VS-027 여름 컨퍼런스 초안 구상 / Outline a summer conference plan
