@@ -110,3 +110,9 @@ The first proposed measure is time with at least one target visible divided by v
 ## 2026-12-18 KST · 대본 V4 및 재리허설 / Pitch V4 and timed rehearsal
 
 사용자 선택 압축안을 적용해 603단어로 정리했다. V3 리허설 평균 속도 기준 약 5:09이며 5분 이내인지는 검증 전이다. 이미지 mAP50와 실제 영상에서 드러난 모델 한계, 시장과 파트너 목표, 예시는 보존한다. 다음은 V4 시간 측정 후 필요 시 중복 표현을 추가 감축하는 것이다. / Applied selected cuts; estimated 5:09, not a measured duration. Retain the field-test limitation and core pitch evidence. Rehearse and trim further if necessary; no tracker changes.
+
+## 2026-12-18 KST · 결선 슬라이드 V4 / Final pitch visuals
+
+- **완료 / Done** — V4 기반 영문 10장 슬라이드(PPTX)와 화면 공유용 PDF를 비공개 제작했다. 렌더링 및 PPTX 구조 검증을 통과했다. 167회 방문 관측과 7분/1분 UI 예시, 91.4% mAP50, 영상 두 편의 양성 표본 0/40 탐지 결과를 구분했다. / Prepared and validated the private deck and backup. Example dashboard is not field data; image benchmark and limited video pilot remain separate.
+- **진행 / In progress** — 5분 제한에 맞춘 V4 대본과 슬라이드 전환 합동 리허설. / Timed delivery with slide transitions is not yet measured.
+- **막힘·다음 / Open & next** — 영상 일반화, 시제품 부품원가·현장 파일럿은 미검증 상태다. 결선 전 최종 시간 확인, 결선 후 별도 현장 데이터로 모델 개선 및 재평가. / Confirm timing, then improve the model using distinct field footage and validate it independently. No new experiment, outreach, or task-tracker change.
