@@ -120,3 +120,9 @@ The first proposed measure is time with at least one target visible divided by v
 ## 2026-12-18 KST · 비용 질의응답 후보 / Hardware cost Q&A proposal
 
 **제안 / Proposal — not a design freeze.** 카메라 노드: Raspberry Pi Camera Module 3 Standard(공식 시작가 $25, 근접 초점 약 10 cm), Pi Zero 2 W(공식 $15, 영상 수집·전송만), Zero용 CSI 케이블 $5, microSD $7, 전원 $8, 보호 외함 $12, 마운트 $5로 부품비 $77 추정. 액세서리는 견적 전 예산값이며 외함 방수·초점·영상 전송을 검증해야 한다. 공유 로컬 연산은 기존 PC로 파일럿하거나 Jetson 후보를 벤치마크한다. / Separate camera-node parts from shared inference; the node is not an RF-DETR accelerator. Official price anchors: [Pi camera](https://www.raspberrypi.com/products/camera-module-3/), [Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/), [NVIDIA Marketplace](https://marketplace.nvidia.com/en-us/enterprise/robotics-edge/jetson-orin-nano-super-developer-kit/) and [FAQ](https://developer.nvidia.com/embedded/faq). The marketplace and FAQ list $399, while older launch information lists $249. Budget $509 for shared hardware ($399 + $40 storage + $40 network + $30 enclosure), all extras estimates. $77 + $509/N gives $204.25 at N=4 and $140.63 at N=8; these are arithmetic examples, not verified stream capacity or selling prices. Verify throughput, model accuracy at selected capture rate, close focus, weather conditions, connectivity, power, local buffering; costs exclude installation, labor, sales tax/shipping and recurring operations. No tracker changes, purchases, or confirmed component selections.
+
+## 2026-12-18 KST 결선 발표 자료 V5 / Final pitch slides V5
+
+결선 대본 V5를 기준으로 비공개 PPTX 12장을 제작했다. 첫 장은 대기 화면이며 2~4장은 새로운 도입에 맞춰 넘긴다. 다음 리허설에서는 첫 질문부터 마지막 인사까지 화면 전환과 멈춤을 포함해 5분 안에 들어오는지 잰다. 아직 V5 실측 시간은 없다.
+
+Use the 12-slide V5 deck with the revised script. Hold slide 1 before speaking and use the notes to time slides 2 through 4. The next step is a timed rehearsal from the first question through the closing thanks, including pauses and slide changes. The five-minute limit remains unverified for V5.
