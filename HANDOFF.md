@@ -102,3 +102,7 @@ The first proposed measure is time with at least one target visible divided by v
 ## 2026-12-18 KST · 결선 대본 V3 / Final pitch V3
 
 사용자 지정 발표 표현을 반영했다. 미국은 2023년 첫 발견 사례로 언급한다. 양봉인과의 파일럿은 2027년 봄까지 추진하는 목표로 변경되었으며 실제 협의 일정은 미확정이다. 발표 용어 yellow-legged hornet(등검은말벌)은 기존 데이터셋 라벨 Asian Hornet과 구분하고, 학습 및 평가 기록은 수정하지 않았다. / Updated pitch wording and US context. The spring 2027 pilot remains an objective, not an agreement. Presentation terminology does not relabel the historical model or change its evaluation protocol. No tracker changes.
+
+## 2026-12-18 KST · 리허설 타이밍 / Rehearsal timing
+
+사용자 보고: V3 약 681단어, 리허설 5:49(제한 5:00). 반복 및 장황한 문장 117단어 감축을 제안했으며 동일한 평균 속도라면 약 4:49로 추정한다. 핵심 시장 수치, 제품 차별점과 예시, 사전등록 평가 및 부정적 결과, 협력 현황과 계획, 비용·시장 확장은 유지하는 방향이다. 사용자 확정 후 수정 및 실제 시간 재측정이 필요하다. / Timed rehearsal reported by user; compression proposed, not adopted. Rehearse the revised script to confirm timing; no tracker changes.
