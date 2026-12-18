@@ -106,3 +106,7 @@ The first proposed measure is time with at least one target visible divided by v
 ## 2026-12-18 KST · 리허설 타이밍 / Rehearsal timing
 
 사용자 보고: V3 약 681단어, 리허설 5:49(제한 5:00). 반복 및 장황한 문장 117단어 감축을 제안했으며 동일한 평균 속도라면 약 4:49로 추정한다. 핵심 시장 수치, 제품 차별점과 예시, 사전등록 평가 및 부정적 결과, 협력 현황과 계획, 비용·시장 확장은 유지하는 방향이다. 사용자 확정 후 수정 및 실제 시간 재측정이 필요하다. / Timed rehearsal reported by user; compression proposed, not adopted. Rehearse the revised script to confirm timing; no tracker changes.
+
+## 2026-12-18 KST · 대본 V4 및 재리허설 / Pitch V4 and timed rehearsal
+
+사용자 선택 압축안을 적용해 603단어로 정리했다. V3 리허설 평균 속도 기준 약 5:09이며 5분 이내인지는 검증 전이다. 이미지 mAP50와 실제 영상에서 드러난 모델 한계, 시장과 파트너 목표, 예시는 보존한다. 다음은 V4 시간 측정 후 필요 시 중복 표현을 추가 감축하는 것이다. / Applied selected cuts; estimated 5:09, not a measured duration. Retain the field-test limitation and core pitch evidence. Rehearse and trim further if necessary; no tracker changes.
