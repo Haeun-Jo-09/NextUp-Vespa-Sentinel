@@ -91,3 +91,10 @@ The first proposed measure is time with at least one target visible divided by v
 - **진행 / In progress** — 양봉 영상 제작자에게 연락했다는 사용자 보고. 파일럿은 제안이며 합의되지 않았다. 연구 자료 지원과 모델 완성 이후 활용 논의 의향은 정식 협력 확정과 구분한다. / Outreach reported; research support and potential future discussions do not establish a formal partnership.
 - **제안 / Proposal** — 한국의 첫 기록(2003년) 이후 빠른 확산 사례를 바탕으로 VespAI의 조기 발견과 Vespa Sentinel의 정착 이후 벌통 단위 관측을 상호 보완 연구 방향으로 제안한다. [침입 확산 연구](https://doi.org/10.1016/j.aspen.2011.11.004) / Explore how early detection and long-term hive monitoring can complement one another. Field effectiveness and collaboration remain unconfirmed.
 - **다음 / Next** — 사용자 검토 후 협력 제안 전달 여부 결정, 현장 영상 기반 데이터·모델 개선, 파일럿 및 공동 행사 가능성 검토. / Outreach and the summer event are not confirmed. No change to tracker status.
+
+## 2026-12-18 KST · 결선 암기 대본 V2 / Final pitch V2
+
+- **완료 / Done** — 영한 2페이지 결선 대본을 비공개로 제작했다. 91.4% mAP50 이미지 시험 결과와 실제 벌통 영상에서 탐지에 어려움을 겪은 결과를 구분한다. / Bilingual memorization script finalized; field efficacy is not claimed.
+- **사용자 확인 / User reported** — 국내 연구 협력이 합의됐다는 사용자 확인. 협력 범위와 모델 활용은 추가 검토가 필요하다. 양봉인 연락은 보고됐으며 2027년 3월 파일럿은 목표, VespAI 여름 공동 컨퍼런스는 제안이다. / Research partnership reported, details unverified; pilot and conference not yet confirmed.
+- **시장 방향 / Market direction** — 양봉가를 초기 대상으로 하고, 장기적으로 연구기관에 지역별 말벌 활동 지도를 제공한다. 관측 활동은 피해 위험과 구분하며 지도와 사업화는 검증 전이다. / Start with beekeepers; eventually provide regional activity maps to research institutions. Activity is not a validated risk score.
+- **다음 / Next** — 결선 리허설로 실제 소요 시간을 확인하고, 발표 후 실제 벌통 영상 기반 모델 개선·현장 검증을 진행한다. / Rehearse and confirm timing; improve and validate on hive-entrance video. No tracker changes.
