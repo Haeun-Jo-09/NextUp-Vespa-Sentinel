@@ -98,3 +98,7 @@ The first proposed measure is time with at least one target visible divided by v
 - **사용자 확인 / User reported** — 국내 연구 협력이 합의됐다는 사용자 확인. 협력 범위와 모델 활용은 추가 검토가 필요하다. 양봉인 연락은 보고됐으며 2027년 3월 파일럿은 목표, VespAI 여름 공동 컨퍼런스는 제안이다. / Research partnership reported, details unverified; pilot and conference not yet confirmed.
 - **시장 방향 / Market direction** — 양봉가를 초기 대상으로 하고, 장기적으로 연구기관에 지역별 말벌 활동 지도를 제공한다. 관측 활동은 피해 위험과 구분하며 지도와 사업화는 검증 전이다. / Start with beekeepers; eventually provide regional activity maps to research institutions. Activity is not a validated risk score.
 - **다음 / Next** — 결선 리허설로 실제 소요 시간을 확인하고, 발표 후 실제 벌통 영상 기반 모델 개선·현장 검증을 진행한다. / Rehearse and confirm timing; improve and validate on hive-entrance video. No tracker changes.
+
+## 2026-12-18 KST · 결선 대본 V3 / Final pitch V3
+
+사용자 지정 발표 표현을 반영했다. 미국은 2023년 첫 발견 사례로 언급한다. 양봉인과의 파일럿은 2027년 봄까지 추진하는 목표로 변경되었으며 실제 협의 일정은 미확정이다. 발표 용어 yellow-legged hornet(등검은말벌)은 기존 데이터셋 라벨 Asian Hornet과 구분하고, 학습 및 평가 기록은 수정하지 않았다. / Updated pitch wording and US context. The spring 2027 pilot remains an objective, not an agreement. Presentation terminology does not relabel the historical model or change its evaluation protocol. No tracker changes.
