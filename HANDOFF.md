@@ -84,3 +84,10 @@ The first proposed measure is time with at least one target visible divided by v
 ## 2026-12-17 KST · 연락 및 행사 계획 / Outreach and event planning
 
 [과제 원본](TASKS.md)에 양봉 영상 제작자와 VespAI에 각각 연락하고 여름 컨퍼런스 초안을 구상하는 일이 추가됐다. 23건 모두 원본에서 ‘할 일’ 상태다. / The tracker lists two outreach tasks and a summer conference outline. All 23 tasks remain open, including VS-024, whose pilot results are documented in [EXPERIMENTS.md](EXPERIMENTS.md).
+
+## 2026-12-18 KST · 결선 및 협력 제안 / Final pitch and prospective collaboration
+
+- **완료 / Done** — 결선 표현 검토: 사전 정의한 평가 규칙, 이미지 테스트와 실제 벌통 영상의 차이, 협력 현황과 계획을 구분. / Rehearsed evaluation wording and the distinction between image benchmarks and the negative video pilot.
+- **진행 / In progress** — 양봉 영상 제작자에게 연락했다는 사용자 보고. 파일럿은 제안이며 합의되지 않았다. 연구 자료 지원과 모델 완성 이후 활용 논의 의향은 정식 협력 확정과 구분한다. / Outreach reported; research support and potential future discussions do not establish a formal partnership.
+- **제안 / Proposal** — 한국의 첫 기록(2003년) 이후 빠른 확산 사례를 바탕으로 VespAI의 조기 발견과 Vespa Sentinel의 정착 이후 벌통 단위 관측을 상호 보완 연구 방향으로 제안한다. [침입 확산 연구](https://doi.org/10.1016/j.aspen.2011.11.004) / Explore how early detection and long-term hive monitoring can complement one another. Field effectiveness and collaboration remain unconfirmed.
+- **다음 / Next** — 사용자 검토 후 협력 제안 전달 여부 결정, 현장 영상 기반 데이터·모델 개선, 파일럿 및 공동 행사 가능성 검토. / Outreach and the summer event are not confirmed. No change to tracker status.
