@@ -132,3 +132,7 @@ Use the 12-slide V5 deck with the revised script. Hold slide 1 before speaking a
 - **완료 / Done** — Next Up Founders Prize 2026 결선 발표 및 결과 확인: Vespa Sentinel은 결선 진출작이며 최종 수상작에 선정되지 않았다. / Completed the final round as a finalist; no prize awarded.
 - **진행·막힘 / Open** — 대회 수상 여부는 기술 성능 및 사업성 검증과 별개다. 기존 v3 이미지·영상 평가 결과는 변경되지 않았다. 시제품·현장 파일럿의 예산과 일정은 확정되지 않았다. / Technical results are unchanged; prototype and pilot funding and timing remain unconfirmed.
 - **다음 제안 / Next proposal** — 사용자와 후속 프로젝트 방향을 검토하고, 평가 피드백을 확보할 수 있다면 반영할 개선 항목을 정한다. 현장 영상 기반 모델 개선 및 독립 검증은 이전 제안으로 유지한다. / Review the next direction with the user, consider feedback when available and retain field-data improvement and independent validation as proposals. No task-tracker changes or outreach.
+
+## 2026-12-27 KST · 결선 이후 개발 방향 / Post-competition direction
+
+결선 후 개발 방향에 대한 사용자 발언에 따르면 실제 제품을 목표로 개발을 이어갈 의향이 있다. 구체적인 개발 순서와 시제품·현장 파일럿의 예산 및 일정은 아직 정해지지 않았다. / The founder intends to continue product development. Priorities, funding and dates for a prototype and field pilot remain open.
