@@ -126,3 +126,9 @@ The first proposed measure is time with at least one target visible divided by v
 결선 대본 V5를 기준으로 비공개 PPTX 12장을 제작했다. 첫 장은 대기 화면이며 2~4장은 새로운 도입에 맞춰 넘긴다. 다음 리허설에서는 첫 질문부터 마지막 인사까지 화면 전환과 멈춤을 포함해 5분 안에 들어오는지 잰다. 아직 V5 실측 시간은 없다.
 
 Use the 12-slide V5 deck with the revised script. Hold slide 1 before speaking and use the notes to time slides 2 through 4. The next step is a timed rehearsal from the first question through the closing thanks, including pauses and slide changes. The five-minute limit remains unverified for V5.
+
+## 2026-12-24 KST · 결선 결과 (12-27 확인) / Competition result (reviewed Dec 27)
+
+- **완료 / Done** — Next Up Founders Prize 2026 결선 발표 및 결과 확인: Vespa Sentinel은 결선 진출작이며 최종 수상작에 선정되지 않았다. / Completed the final round as a finalist; no prize awarded.
+- **진행·막힘 / Open** — 대회 수상 여부는 기술 성능 및 사업성 검증과 별개다. 기존 v3 이미지·영상 평가 결과는 변경되지 않았다. 시제품·현장 파일럿의 예산과 일정은 확정되지 않았다. / Technical results are unchanged; prototype and pilot funding and timing remain unconfirmed.
+- **다음 제안 / Next proposal** — 사용자와 후속 프로젝트 방향을 검토하고, 평가 피드백을 확보할 수 있다면 반영할 개선 항목을 정한다. 현장 영상 기반 모델 개선 및 독립 검증은 이전 제안으로 유지한다. / Review the next direction with the user, consider feedback when available and retain field-data improvement and independent validation as proposals. No task-tracker changes or outreach.
